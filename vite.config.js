@@ -3,6 +3,7 @@ import { defineConfig, loadEnv } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import vueJsx from '@vitejs/plugin-vue-jsx'
 import { VitePWA } from 'vite-plugin-pwa'
+import vibegarden from 'vibegarden/vite'
 
 // Vercel's production and preview builds show the Simple/Full toggle. Docker and
 // other builds keep it hidden unless the variable is set.
@@ -116,7 +117,8 @@ export default defineConfig(({ mode }) => {
           // enabled: true,
           type: 'module'
         }
-      })
+      }),
+      vibegarden()
     ],
     resolve: {
       alias: {
